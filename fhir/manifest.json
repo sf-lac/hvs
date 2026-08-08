@@ -1,0 +1,42 @@
+{
+  "generated": "2026-08-07T22:56:51.891245+00:00",
+  "base_url": "https://example.github.io/hvs/fhir",
+  "fhir_version": "4.0.1",
+  "resources": {
+    "Patient": {
+      "files": [
+        "patients.ndjson"
+      ],
+      "count": 18
+    },
+    "Location": {
+      "files": [
+        "locations.ndjson"
+      ],
+      "count": 22
+    },
+    "Encounter": {
+      "files": [
+        "encounters.ndjson"
+      ],
+      "count": 18
+    },
+    "Device": {
+      "files": [
+        "devices.ndjson"
+      ],
+      "count": 18
+    }
+  },
+  "sepsis_cohort": [
+    "ICU-A-01",
+    "ICU-A-02",
+    "ICU-A-03"
+  ],
+  "census": 18,
+  "units": [
+    "ICU-A",
+    "ICU-B",
+    "STEPDOWN"
+  ]
+}
